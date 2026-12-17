@@ -1,0 +1,29 @@
+*.log
+secrets.txt
+
+# Ignore everything unless explicitly allowed
+*
+
+# Lab 4 submission files
+!/.gitignore
+!/README.md
+!/AI_USAGE.md
+!/environment.yml
+
+# Scripts
+!/scripts/
+!/scripts/queries.sql
+!/scripts/build_feature_table.py
+
+# Database
+!/data/
+!/data/raw/
+!/data/raw/cohort.db
+
+# Final feature table
+!/data/processed/
+!/data/processed/feature_table.tsv
+
+# Data dictionary
+!/metadata/
+!/metadata/data_dictionary.md
